@@ -2430,13 +2430,12 @@ end
     <slider x="10" y="193" width="320" height="34" min="4" max="30" default="8.0" step="1" direction="Horizontal" display="patches_game" variable="patches_game"></slider>
     <slider x="10" y="237" width="320" height="34" min="1" max="21" default="3.0" step="1" direction="Horizontal" display="numAgents" variable="numAgents"></slider>
     <button x="10" y="281" height="33" disableUntilTicks="false" forever="false" kind="Observer" display="2. Initialize Session" width="320" sizeVersion="0">initialize-session</button>
-    <slider x="10" y="324" width="320" height="34" min="0" max="0.275" default="0.05" step="0.001" direction="Horizontal" display="sl_p_fine" variable="sl_p_fine"></slider>
+    <slider x="10" y="324" width="320" height="34" min="0" max="0.11" default="0.05" step="0.001" direction="Horizontal" display="sl_p_fine" variable="sl_p_fine"></slider>
     <slider x="10" y="368" width="320" height="34" min="0" max="11" default="5" step="1" direction="Horizontal" display="sl_defendCost" variable="sl_defendCost"></slider>
-    <slider x="10" y="412" width="320" height="34" min="1" max="5" default="2" step="1" direction="Horizontal" display="sl_fine" variable="sl_fine"></slider>
-    <button x="10" y="456" height="33" disableUntilTicks="false" forever="false" kind="Observer" display="3. Setup" width="320" sizeVersion="0">setup</button>
-    <monitor x="10" y="499" height="45" precision="0" fontSize="11" width="320" display="current tick (round/phase step)">ticks</monitor>
-    <button x="10" y="550" height="33" disableUntilTicks="true" forever="true" kind="Observer" display="4. Go / Pause" width="320" sizeVersion="0">go</button>
-    <output x="10" y="593" height="300" fontSize="12" width="320"></output>
+    <button x="10" y="412" height="33" disableUntilTicks="false" forever="false" kind="Observer" display="3. Setup" width="320" sizeVersion="0">setup</button>
+    <monitor x="10" y="455" height="45" precision="0" fontSize="11" width="320" display="current tick (round/phase step)">ticks</monitor>
+    <button x="10" y="506" height="33" disableUntilTicks="true" forever="true" kind="Observer" display="4. Go / Pause" width="320" sizeVersion="0">go</button>
+    <output x="10" y="549" height="300" fontSize="12" width="320"></output>
     <plot x="340" y="10" width="320" height="220" xMin="0.0" xMax="10.0" yMin="0.0" yMax="10.0" autoPlotX="true" autoPlotY="true" legend="true" display="Player Score">
       <setup></setup>
       <update></update>
