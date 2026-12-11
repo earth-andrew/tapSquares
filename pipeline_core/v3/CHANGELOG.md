@@ -2,6 +2,9 @@
 
 Where people act. Built from v2; v1 and v2 are unchanged. **Not run yet** in NetLogo or R. The logic of the patch-choice model and of the class formation was prototyped in Python on the expanded cropRaider pool (numpy only); the R and NetLogo code was written separately and checked only for balanced brackets / valid XML.
 
+## Redrawn digit shapes (visual only)
+`num-0` ... `num-9` (the digits drawn by `integer-as-agents`) are replaced by cleaner, bolder digits made from Poppins Bold outlines (SIL Open Font License), at most 140 of the 300 canvas units wide so neighbouring digits do not touch. Same shape names, so nothing else changes; `num-minus` is unchanged. Applied to the core template and ABM generator and to every game's v3 template and ABM generator. Only the ten digit shapes differ from the previous files.
+
 ## Why
 In v2 the model saw only the patches a player acted on, so it could say what a person does once on a patch but not which patches they go for. On the expanded pool (11 player types) clustering v2's per-person weights gave classes unrelated to type (adjusted Rand index 0.05, silhouette 0.10); clustering what people do once on a patch found about 3 groups (ARI up to 0.14); clustering patch-choice preferences found 7 interpretable groups (ARI 0.50).
 
